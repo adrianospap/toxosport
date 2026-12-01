@@ -377,6 +377,7 @@ footer a{text-decoration:none;transition:color .2s}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:26px}
 .cc{background:var(--g);border-radius:14px;padding:18px;text-decoration:none;transition:background .2s,color .2s}
 
+.cc.soc{display:flex;align-items:center;gap:12px}.cc .si{flex:none;width:42px;height:42px;border-radius:50%;background:var(--or);color:var(--orx);display:grid;place-items:center;transition:background .2s,color .2s}.cc .si svg{width:20px;height:20px}
 .cc small{display:block;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;opacity:.7}.cc b{font-size:16px}
 .ct .map{min-height:600px}
 @media(max-width:860px){.ct{grid-template-columns:1fr}.ct .map{min-height:360px}.cards{grid-template-columns:1fr}}
@@ -443,7 +444,7 @@ footer a:hover{color:#fff}
 .crumb a:hover{color:var(--or)}
 .side li button:hover{color:var(--or)}
 .gal:hover img{transform:scale(1.9)}
-.cc:hover{background:var(--or);color:var(--orx)}
+.cc:hover{background:var(--or);color:var(--orx)}.cc:hover .si{background:var(--orx);color:var(--or)}
 }
 </style>
 </head>
@@ -622,7 +623,7 @@ footer a:hover{color:#fff}
 <section class="pg" id="p-epikoinonia"><div class="w">
   <div class="ph"><div class="crumb"><a href="#arxiki">Αρχική</a> / Επικοινωνία</div><h1 class="hx">Μίλα <span class="o">μαζί μας.</span></h1></div>
   <div class="ct">
-    <div><div class="cards"><a class="cc" href="tel:+302109633703"><small>Τηλέφωνο</small><b>210 9633703</b></a><a class="cc" href="mailto:sales@toxosport.gr"><small>Email</small><b>sales@toxosport.gr</b></a><a class="cc" href="https://www.google.com/maps/search/?api=1&query=37.8774423,23.7645703" target="_blank" rel="noopener"><small>Κατάστημα</small><b>Στοργής 2 & Γούναρη 151, Γλυφάδα</b></a><a class="cc" href="https://www.instagram.com/toxosport/" target="_blank" rel="noopener"><small>Instagram · Facebook</small><b>@toxosport</b></a></div>
+    <div><div class="cards"><a class="cc" href="tel:+302109633703"><small>Τηλέφωνο</small><b>210 9633703</b></a><a class="cc" href="mailto:sales@toxosport.gr"><small>Email</small><b>sales@toxosport.gr</b></a><a class="cc" href="https://www.google.com/maps/search/?api=1&query=37.8774423,23.7645703" target="_blank" rel="noopener"><small>Κατάστημα</small><b>Στοργής 2 & Γούναρη 151, Γλυφάδα</b></a><a class="cc soc" href="https://www.instagram.com/toxosport/" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><small>Instagram</small><b>@toxosport</b></span></a><a class="cc soc" href="https://www.facebook.com/toxosport/" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg></span><span><small>Facebook</small><b>Toxosport</b></span></a></div>
       <form class="cf" id="cf"><input required placeholder="Ονοματεπώνυμο" aria-label="Ονοματεπώνυμο"><input required type="email" placeholder="Email" aria-label="Email"><input placeholder="Τηλέφωνο" aria-label="Τηλέφωνο"><textarea required placeholder="Το μήνυμά σου" aria-label="Μήνυμα"></textarea><div><button class="btn or">Αποστολή</button></div></form></div>
     <div class="map" data-map><img data-i="map" alt="Χάρτης: Toxosport, Στοργής 2, Γλυφάδα"><div class="pin"><b>Toxosport</b><i></i></div><span class="att">© OpenStreetMap contributors</span></div>
   </div>
@@ -647,7 +648,7 @@ footer a:hover{color:#fff}
     <details class="fcol"><summary>Βοήθεια</summary><ul><li><a href="#epikoinonia">Τρόποι πληρωμής</a></li><li><a href="#epikoinonia">Αποστολές & επιστροφές</a></li><li><a href="#epikoinonia">Όροι χρήσης</a></li><li><a href="#epikoinonia">Πολιτική απορρήτου</a></li></ul></details>
     <details class="fcol"><summary>Επικοινωνία</summary><ul><li>Στοργής 2 & Γούναρη 151, 166 74 Γλυφάδα</li><li><a href="tel:+302109633703">210 9633703</a></li><li><a href="mailto:sales@toxosport.gr">sales@toxosport.gr</a></li></ul></details>
   </div>
-  <div class="lg"><span class="pay"><i>Visa</i><i>Mastercard</i><i>Αντικαταβολή</i><i>Κατάθεση</i></span><span>© <span id="yr"></span> Toxosport · Demo</span><span>Κατασκευή <a href="https://www.instagram.com/talosmedia.gr/" target="_blank" rel="noopener"><b>TALOS Digital Media</b></a></span></div>
+  <div class="lg"><span class="pay"><i>Visa</i><i>Mastercard</i><i>Αντικαταβολή</i><i>Κατάθεση</i></span><span>© <span id="yr"></span> Toxosport · Demo</span><span>Κατασκευή <a href="https://adrianospap.github.io/talosmedia/" target="_blank" rel="noopener"><b>TALOS Digital Media</b></a></span></div>
 </div></footer>
 <div class="toast" id="toast"></div>
 
